@@ -17,4 +17,13 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 Its DAY2: i have done with learning , Understanding and Implementing all the required libraries. Some important are listed below:
-1.
+1.We'll use three main libraries.
+React.js
+Builds your website using reusable components such as Navbar, Hero and Phone Showcase.
+CORE FRAMEWORK – ALREADY INSTALLED
+Framer Motion (Motion)
+Adds smooth entrance animations, transitions, hover effects and phone movements.
+ANIMATION LIBRARY
+Lucide React
+Provides clean icons for navigation, arrows, menus and buttons.
+ICON LIBRARY
