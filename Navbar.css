@@ -1,0 +1,14 @@
+function Navbar() {
+  return (
+    <nav style={{
+      background: "#05070A",
+      color: "#A3FF12",
+      padding: "30px",
+      fontSize: "25px"
+    }}>
+      NEXORA.
+    </nav>
+  );
+}
+
+export default Navbar;
